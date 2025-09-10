@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jeslyn's Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      background-color: #fff0f5; /* pastel pink */
+    }
+    .cute-bg {
+      background-image: url('https://www.transparenttextures.com/patterns/stardust.png');
+    }
+    .sticky-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 240, 245, 0.95);
+      backdrop-filter: blur(6px);
+    }
+    .dark-mode {
+      background-color: #1f2937 !important; /* gray-800 */
+      color: #fdf2f8 !important; /* pastel light text */
+    }
+    .dark-card {
+      background-color: #374151 !important; /* gray-700 */
+      color: #fdf2f8 !important;
+    }
+  </style>
+</head>
+<body class="font-sans text-gray-800 cute-bg">
+
+  <!-- Navigation -->
+  <nav class="sticky-nav flex justify-between items-center px-6 py-3 shadow-md">
+    <div class="font-bold text-pink-600">Jeslyn Angelica Widjaja</div>
+    <div class="flex items-center space-x-6">
+      <a href="#about" class="text-pink-600 hover:underline">About</a>
+      <a href="#education" class="text-blue-600 hover:underline">Education</a>
+      <a href="#organization" class="text-yellow-600 hover:underline">Organization</a>
+      <a href="#contact" class="text-pink-600 hover:underline">Contact</a>
+      <button id="modeToggle" class="ml-4 bg-white rounded-full p-2 shadow">
+        ☀️
+      </button>
+    </div>
+  </nav>
+
+  <!-- Header -->
+  <header class="text-center py-8">
+    <img src="foto.jpg" alt="Jeslyn Photo" class="w-32 h-32 mx-auto rounded-full shadow-lg border-4 border-pink-200">
+    <h1 class="text-3xl font-bold mt-4">Hi, I'm Jeslyn</h1>
+    <p class="mt-2">
+      <span class="font-medium text-pink-600">M0403241065</span> | 
+      <span class="font-medium text-blue-600">Ilmu Komputer</span> | 
+      <span class="font-medium text-yellow-600">De Morgan</span>
+    </p>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="max-w-3xl mx-auto p-6 bg-white rounded-lg shadow-md mb-6">
+    <h2 class="text-2xl font-semibold border-b-2 border-pink-300 inline-block mb-3">About Me</h2>
+    <p class="leading-relaxed">
+      Anak kedua dari dua bersaudara yang mulai mencoba hidup mandiri di kota Bogor.<br>
+      <span class="italic">Fun fact: aku gasuka minum air putih 😅</span>
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="max-w-3xl mx-auto p-6 bg-white rounded-lg shadow-md mb-6">
+    <h2 class="text-2xl font-semibold border-b-2 border-blue-300 inline-block mb-3">Education</h2>
+    <ul class="space-y-2">
+      <li class="p-3 bg-pink-50 rounded">2024-Now <b>IPB University</b></li>
+      <li class="p-3 bg-blue-50 rounded">2021-2024 <b>SMA Negeri 17 Jakarta</b></li>
+    </ul>
+  </section>
+
+  <!-- Organization -->
+  <section id="organization" class="max-w-5xl mx-auto p-6 bg-white rounded-lg shadow-md mb-6">
+    <h2 class="text-2xl font-semibold border-b-2 border-yellow-300 inline-block mb-3">Organization</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">STEM 2025</h3>
+        <p class="font-bold italic">Logsum</p>
+        <p>2025</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">Agriinformatics 2025</h3>
+        <p class="font-bold italic">Humas</p>
+        <p>2025</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">ISAC 2025</h3>
+        <p class="font-bold italic">Humas</p>
+        <p>2025</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">IEEE Student Branch IPB University</h3>
+        <p class="font-bold italic">Manager of Information</p>
+        <p>2025-Now</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">Karya Ilmiah Remaja</h3>
+        <p class="font-bold italic">Humas</p>
+        <p>2022-2023</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">RohKris 17 Jakarta</h3>
+        <p class="font-bold italic">Humas</p>
+        <p>2022-2023</p>
+      </div>
+      <div class="bg-white shadow-md p-4 rounded-lg hover:scale-105 transition-transform text-center">
+        <h3 class="text-xl font-bold">OSIS/MPK SMA Negeri 17 Jakarta</h3>
+        <p class="font-bold italic">Sekretaris 2 MPK</p>
+        <p>2022-2023</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="max-w-3xl mx-auto p-6 bg-white rounded-lg shadow-md mb-6">
+    <h2 class="text-2xl font-semibold border-b-2 border-pink-300 inline-block mb-3">Contact Me</h2>
+    <p>Email: <a href="mailto:angelicaajeslyn@apps.ipb.ac.id" class="text-blue-600">angelicaajeslyn@apps.ipb.ac.id</a></p>
+    <p>IG: <a href="https://www.instagram.com/jeslyn_angelica" target="_blank" class="text-pink-600">@jeslyn_angelica</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/jeslyn-angelica-widjaja" target="_blank" class="text-blue-600">Jeslyn Angelica Widjaja</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-4 text-gray-600">
+    <p>© 2025 Jeslyn | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Dark/Light mode toggle fix
+    const btn = document.getElementById('modeToggle');
+    let dark = false;
+    btn.addEventListener('click', () => {
+      dark = !dark;
+      if (dark) {
+        document.body.classList.add('dark-mode');
+        document.querySelectorAll('section, .bg-white').forEach(el => el.classList.add('dark-card'));
+        btn.textContent = '🌙';
+      } else {
+        document.body.classList.remove('dark-mode');
+        document.querySelectorAll('section, .bg-white').forEach(el => el.classList.remove('dark-card'));
+        btn.textContent = '☀️';
+      }
+    });
+  </script>
+
+</body>
+</html>
